@@ -14,7 +14,7 @@ const Signup = () => {
   const onSubmit = async (data) => {
     try {
       const response = await fetch(
-        "http://localhost:9000/api/v1/authentication/signup",
+        "https://b105backend.onrender.com/api/v1/authentication/signup",
         {
           method: "POST",
           headers: { "Content-Type": "application/json" },

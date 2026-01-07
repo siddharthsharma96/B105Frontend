@@ -24,7 +24,7 @@ const Restaurant = () => {
     const fetchApi = async () => {
       try {
         const response = await fetch(
-          `http://localhost:9000/api/v1/restaurant/${resId}`
+          `https://b105backend.onrender.com/api/v1/restaurant/${resId}`
         );
         const data = await response.json();
         setRestaurant(data.data.restaurant);
